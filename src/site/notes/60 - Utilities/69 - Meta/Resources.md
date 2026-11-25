@@ -1,12 +1,8 @@
 ---
-{"dg-publish":true,"permalink":"/60-utilities/69-meta/resources/","tags":["type/list","area/career","area/personal-development","keyword/cybersecurity"],"noteIcon":"","created":"2026-10-16T11:46:54.334-07:00","updated":"2026-11-17T03:31:55.834-08:00","ctime":"2026-10-16T11:46:54.334-07:00","mtime":"2026-11-17T03:31:55.834-08:00","dg-note-properties":{"tags":["type/list","area/career","area/personal-development","keyword/cybersecurity"],"growth":"evergreen"}}
+{"dg-publish":true,"permalink":"/60-utilities/69-meta/resources/","tags":["area/career","area/personal-development","keyword/cybersecurity"],"noteIcon":"","created":"2026-10-16T11:46:54.334-07:00","updated":"2026-11-19T13:53:49.817-08:00","ctime":"2026-10-16T11:46:54.334-07:00","mtime":"2026-11-19T13:53:49.817-08:00","dg-note-properties":{"created":"2026-10-16","type":["list"],"tags":["area/career","area/personal-development","keyword/cybersecurity"],"up":["[[60 - Utilities/65 - Maps/Library]]"],"growth":"evergreen"}}
 ---
 
-Date created: [[20 - Logs/25 - Days/2026-10-16\|2026-10-16]] 
-Type: #type/list 
-Area: #area/career #area/personal-development 
-Keyword: #keyword/cybersecurity 
-Last updated: [[20 - Logs/25 - Days/2026-11-14\|2026-11-14]] 
+> *Last updated: [[20 - Logs/25 - Days/2026-11-14\|2026-11-14]]* 
 
 ---
 
@@ -20,6 +16,15 @@ Last updated: [[20 - Logs/25 - Days/2026-11-14\|2026-11-14]]
 ### Python programming language
 - https://inventwithpython.com - online books on Python
 - https://codewith.mu/en/tutorials/1.2/ - tutorials on beginner coding concepts
+- https://openpython.org/resources/python-cheat-sheet 
+- https://openpython.org/resources/python-glossary 
+- https://openpython.org/resources/python-errors 
+#### Python automation
+- The book [Automate the Boring Stuff](https://automatetheboringstuff.com) is legally free online!
+- https://learnforge.dev/blog/python-automation-guide/#getting-started 
+- https://learnforge.dev/python-automation/course.html - welcome & first module are free
+- https://openpython.org/courses/python-for-automation 
+- https://www.datacamp.com/tutorial/python-automation 
 
 # Personal development
 - [personalvalu.es](https://personalvalu.es/) - free personal values quiz
@@ -66,4 +71,11 @@ Applications come pre-downloaded or are a one-click download / dedicated hardwar
 
 # Recommendations
 - [recommend me a book.com](https://recommendmeabook.com/) - get the first page of a book without author, title, cover, etc and read it. if you liked it, you can reveal the book at the end
+- https://storygraph.app - Goodreads alternative, can search without an account
+
+# DRM-free Ebooks
+- https://standardebooks.org/ 
+- https://www.smashwords.com/ 
+- https://storybundle.com/ 
+- https://www.kobo.com/ - ebooks aren't free but are DRM-free
 
