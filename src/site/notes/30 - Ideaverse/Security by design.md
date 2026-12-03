@@ -1,13 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/30-ideaverse/security-by-design/","tags":["type/reference","area/career","keyword/cybersecurity"],"noteIcon":"","created":"2026-10-21T11:02:36.846-07:00","updated":"2026-11-09T18:34:32.711-08:00","ctime":"2026-10-21T11:02:36.846-07:00","mtime":"2026-11-09T18:34:32.711-08:00","dg-note-properties":{"aliases":["secure design"],"tags":["type/reference","area/career","keyword/cybersecurity"],"growth":"evergreen"}}
+{"dg-publish":true,"permalink":"/30-ideaverse/security-by-design/","tags":["type/reference","area/career","keyword/cybersecurity"],"noteIcon":"","created":"2026-10-21T11:02:36.846-07:00","updated":"2026-11-29T19:37:32.287-08:00","ctime":"2026-10-21T11:02:36.846-07:00","mtime":"2026-11-29T19:37:32.287-08:00","dg-note-properties":{"aliases":["secure design"],"created":"2026-10-21","type":["reference"],"tags":["type/reference","area/career","keyword/cybersecurity"],"up":["[[60 - Utilities/65 - Maps/Cybersecurity Map]]"],"growth":"evergreen"}}
 ---
 
-Date created: [[20 - Logs/25 - Days/2026-10-21\|2026-10-21]] 
-Type: #type/reference 
-Area: #area/career 
-Keywords: #keyword/cybersecurity 
-Source: [CISA](https://www.cisa.gov/securebydesign), [FreeCodeCamp](https://www.freecodecamp.org/news/secure-by-design-engineer-security-into-architecture-before-writing-code/) 
-Last updated: [[20 - Logs/25 - Days/2026-11-09\|2026-11-09]] 
+> *source: [CISA](https://www.cisa.gov/securebydesign), [FreeCodeCamp](https://www.freecodecamp.org/news/secure-by-design-engineer-security-into-architecture-before-writing-code/)* 
+> 
+> *last updated: [[20 - Logs/25 - Days/2026-11-09\|2026-11-09]]* 
 
 ---
 

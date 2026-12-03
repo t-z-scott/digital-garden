@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/home/","noteIcon":"","created":"2026-11-01T01:36:58.227-07:00","updated":"2026-11-17T04:11:52.370-08:00","ctime":"2026-11-01T01:36:58.227-07:00","mtime":"2026-11-17T04:11:52.370-08:00","dg-note-properties":{"up":["[[50 - Outputs/Taylor Scott's Digital Garden]]"],"type":["original"],"growth":"evergreen"}}
+{"dg-publish":true,"permalink":"/home/","noteIcon":"","created":"2026-11-01T01:36:58.227-07:00","updated":"2026-11-29T21:22:43.160-08:00","ctime":"2026-11-01T01:36:58.227-07:00","mtime":"2026-11-29T21:22:43.160-08:00","dg-note-properties":{"created":"2026-11-01","type":["original"],"up":["[[50 - Outputs/Taylor Scott's Digital Garden]]"],"growth":"evergreen"}}
 ---
 
 This is your **launchpad**. Let's go.

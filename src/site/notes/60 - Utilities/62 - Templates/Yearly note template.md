@@ -1,8 +1,6 @@
 ---
-{"dg-publish":true,"permalink":"/60-utilities/62-templates/yearly-note-template/","noteIcon":"","created":"2026-11-01T17:53:41.037-08:00","updated":"2026-11-14T17:16:48.519-08:00","ctime":"2026-11-01T17:53:41.037-08:00","mtime":"2026-11-14T17:16:48.519-08:00","dg-note-properties":{"growth":"evergreen"}}
+{"dg-publish":true,"permalink":"/60-utilities/62-templates/yearly-note-template/","noteIcon":"","created":"2026-11-01T17:53:41.037-08:00","updated":"2026-11-24T19:19:09.507-08:00","ctime":"2026-11-01T17:53:41.037-08:00","mtime":"2026-11-24T19:19:09.507-08:00","dg-note-properties":{"created":null,"type":["year"],"up":null,"growth":"evergreen"}}
 ---
-
-#type/year 
 
 Year quarters: 
 

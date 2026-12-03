@@ -1,9 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/60-utilities/69-meta/resources/","tags":["area/career","area/personal-development","keyword/cybersecurity"],"noteIcon":"","created":"2026-10-16T11:46:54.334-07:00","updated":"2026-11-19T13:53:49.817-08:00","ctime":"2026-10-16T11:46:54.334-07:00","mtime":"2026-11-19T13:53:49.817-08:00","dg-note-properties":{"created":"2026-10-16","type":["list"],"tags":["area/career","area/personal-development","keyword/cybersecurity"],"up":["[[60 - Utilities/65 - Maps/Library]]"],"growth":"evergreen"}}
----
-
-> *Last updated: [[20 - Logs/25 - Days/2026-11-14\|2026-11-14]]* 
-
+{"dg-publish":true,"permalink":"/60-utilities/69-meta/resources/","tags":["area/career","area/personal-development","keyword/cybersecurity"],"noteIcon":"","created":"2026-10-16T11:46:54.334-07:00","updated":"2026-11-30T08:46:33.802-08:00","ctime":"2026-10-16T11:46:54.334-07:00","mtime":"2026-11-30T08:46:33.802-08:00","dg-note-properties":{"created":"2026-10-16","type":["list"],"tags":["area/career","area/personal-development","keyword/cybersecurity"],"up":["[[60 - Utilities/65 - Maps/Library]]"],"growth":"evergreen"}}
 ---
 
 [random Wikipedia page](https://en.wikipedia.org/wiki/Special:Random) 
@@ -27,10 +23,14 @@
 - https://www.datacamp.com/tutorial/python-automation 
 
 # Personal development
+## Personal values
 - [personalvalu.es](https://personalvalu.es/) - free personal values quiz
 - [12axis](https://12axis.vercel.app) - free political views quiz
 - [Audre Lorde's Questionnaire to Oneself](https://lorde-questionnaire.seedaschool.com/) 
 - https://stephango.com/40-questions - 40 question to ask yourself every year
+- [Make Your Own Personal Framework](https://www.annahavron.com/blog/make-your-own-personal-framework) 
+## Finances
+- https://www.reddit.com/r/personalfinance/wiki/commontopics/ - 
 ## Notetaking
 - https://www.linkingyourthinking.com/resources - Obsidian-specific resources from the LYT community
 
@@ -40,6 +40,7 @@
 
 
 # Tech
+- https://myal.vercel.app/app - Material You apps with filters to find FOSS ones
 ## Self-hosting
 - https://awesome-selfhosted.net/
 - https://www.deathplanswitch.com/
@@ -65,6 +66,7 @@ Applications come pre-downloaded or are a one-click download / dedicated hardwar
 ## Homelab
 - https://ez-homelab.com/learn/homelab-starter-guide 
 - https://torminal.com/posts/homelab/start-selfhosting/ 
+- https://www.goodinternetmagazine.com/whats-a-home-lab-and-why-do-you-need-one/ 
 
 ## Freelancing
 - https://gofieldfare.com/ - freemium invoicing app
@@ -72,10 +74,12 @@ Applications come pre-downloaded or are a one-click download / dedicated hardwar
 # Recommendations
 - [recommend me a book.com](https://recommendmeabook.com/) - get the first page of a book without author, title, cover, etc and read it. if you liked it, you can reveal the book at the end
 - https://storygraph.app - Goodreads alternative, can search without an account
+- [Literature Map](https://www.literature-map.com/) - search an author and get recommendations on who to read next
 
 # DRM-free Ebooks
 - https://standardebooks.org/ 
 - https://www.smashwords.com/ 
 - https://storybundle.com/ 
 - https://www.kobo.com/ - ebooks aren't free but are DRM-free
+
 

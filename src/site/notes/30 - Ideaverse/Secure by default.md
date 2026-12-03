@@ -1,13 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/30-ideaverse/secure-by-default/","tags":["type/reference","area/career","keyword/cybersecurity"],"noteIcon":"","created":"2026-10-21T11:11:33.305-07:00","updated":"2026-11-09T18:33:48.159-08:00","ctime":"2026-10-21T11:11:33.305-07:00","mtime":"2026-11-09T18:33:48.159-08:00","dg-note-properties":{"tags":["type/reference","area/career","keyword/cybersecurity"],"growth":"evergreen"}}
+{"dg-publish":true,"permalink":"/30-ideaverse/secure-by-default/","tags":["type/reference","area/career","keyword/cybersecurity"],"noteIcon":"","created":"2026-10-21T11:11:33.305-07:00","updated":"2026-11-29T19:36:26.811-08:00","ctime":"2026-10-21T11:11:33.305-07:00","mtime":"2026-11-29T19:36:26.811-08:00","dg-note-properties":{"created":"2026-10-21","type":["reference"],"tags":["type/reference","area/career","keyword/cybersecurity"],"up":["[[60 - Utilities/65 - Maps/Cybersecurity Map]]"],"growth":"evergreen"}}
 ---
 
-Date created: [[20 - Logs/25 - Days/2026-10-21\|2026-10-21]] 
-Type: #type/reference 
-Area: #area/career 
-Keywords: #keyword/cybersecurity 
-Source: [OWASP](https://devguide.owasp.org/en/04-design/02-web-app-checklist/01-secure-by-default/) 
-Last updated: [[20 - Logs/25 - Days/2026-11-09\|2026-11-09]] 
+> *source: [OWASP](https://devguide.owasp.org/en/04-design/02-web-app-checklist/01-secure-by-default/)* 
+> 
+> *last updated: [[20 - Logs/25 - Days/2026-11-09\|2026-11-09]]* 
 
 ---
 

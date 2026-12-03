@@ -1,16 +1,6 @@
 ---
-{"dg-publish":true,"permalink":"/40-projects/41-homelab-docs/homelab-recovery/","noteIcon":"","created":"2026-11-01T17:21:58.438-08:00","updated":"2026-11-14T16:50:04.425-08:00","ctime":"2026-11-01T17:21:58.438-08:00","mtime":"2026-11-14T16:50:04.425-08:00","dg-note-properties":{"growth":"budding"}}
+{"dg-publish":true,"permalink":"/40-projects/41-homelab-docs/homelab-recovery/","tags":["area/personal-development","keyword/technology","keyword/cybersecurity"],"noteIcon":"","created":"2026-11-01T17:21:58.438-08:00","updated":"2026-11-29T21:28:29.351-08:00","ctime":"2026-11-01T17:21:58.438-08:00","mtime":"2026-11-29T21:28:29.351-08:00","dg-note-properties":{"created":"2026-11-01","type":["original"],"tags":["area/personal-development","keyword/technology","keyword/cybersecurity"],"up":["[[40 - Projects/41 - Homelab Docs/Homelab README]]"],"growth":"budding"}}
 ---
-
-Date created: [[20 - Logs/25 - Days/2026-11-01\|2026-11-01]] 
-Type: #type/original 
-Area: #area/personal-development 
-Keywords: #keyword/technology #keyword/cybersecurity 
-Last updated: 
-
----
-
-up: [[40 - Projects/41 - Homelab Docs/Homelab README\|Homelab README]] 
 
 # Disaster Recovery
 ## Scenario

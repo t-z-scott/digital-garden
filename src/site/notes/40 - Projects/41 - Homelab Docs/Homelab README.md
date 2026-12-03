@@ -1,13 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-projects/41-homelab-docs/homelab-readme/","noteIcon":"","created":"2026-10-31T01:56:07.281-07:00","updated":"2026-11-01T18:44:22.220-08:00","ctime":"2026-10-31T01:56:07.281-07:00","mtime":"2026-11-01T18:44:22.220-08:00","dg-note-properties":{"growth":"budding"}}
----
-
-Date created: [[20 - Logs/25 - Days/2026-10-31\|2026-10-31]] 
-Type: #type/original 
-Area: #area/personal-development 
-Keywords: #keyword/technology #keyword/cybersecurity 
-Last updated: 
-
+{"dg-publish":true,"permalink":"/40-projects/41-homelab-docs/homelab-readme/","tags":["area/personal-development","keyword/technology","keyword/cybersecurity"],"noteIcon":"","created":"2026-10-31T01:56:07.281-07:00","updated":"2026-11-29T20:16:25.446-08:00","ctime":"2026-10-31T01:56:07.281-07:00","mtime":"2026-11-29T20:16:25.446-08:00","dg-note-properties":{"created":"2026-10-31","type":["original"],"tags":["area/personal-development","keyword/technology","keyword/cybersecurity"],"up":["[[40 - Projects/Homelab to self-hosting project]]"],"growth":"budding"}}
 ---
 
 # Homelab Runbook

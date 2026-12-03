@@ -1,11 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/40-projects/100-days-of-code/","tags":["area/career","area/personal-development","keyword/programming","keyword/development"],"noteIcon":"","created":"2026-11-17T23:51:34.491-08:00","updated":"2026-11-19T23:49:47.849-08:00","ctime":"2026-11-17T23:51:34.491-08:00","mtime":"2026-11-19T23:49:47.849-08:00","dg-note-properties":{"created":"2026-11-17","type":["project"],"project status":"on","tags":["area/career","area/personal-development","keyword/programming","keyword/development"],"up":["[[40 - Projects/43 - Efforts/My Job Search]]"]}}
+{"dg-publish":true,"permalink":"/40-projects/100-days-of-code/","tags":["area/career","area/personal-development","keyword/programming","keyword/development"],"noteIcon":"","created":"2026-11-17T23:51:34.491-08:00","updated":"2026-11-26T19:54:39.177-08:00","ctime":"2026-11-17T23:51:34.491-08:00","mtime":"2026-11-26T19:54:39.177-08:00","dg-note-properties":{"created":"2026-11-17","type":["project"],"project status":"on","tags":["area/career","area/personal-development","keyword/programming","keyword/development"],"up":["[[40 - Projects/43 - Efforts/My Job Search]]"]}}
 ---
 
 # log 🪵
 # 2026-11-18
 
-    - [ ] 01:06 - for [[40 - Projects/100DaysOfCode\|100DaysOfCode]], do link-in-bio, then automation script no1, then portfolio, then uhhh. prolly the file notetaking thing
     - [ ] 01:06 - for [[40 - Projects/100DaysOfCode\|100DaysOfCode]], do link-in-bio, then automation script no1, then portfolio, then uhhh. prolly the file notetaking thing
 
 { .block-language-dataview}
@@ -50,7 +49,7 @@ views:
 I find myself really wanting to pick back up where I left off! But it's not about going on a coding binge, it's about *consistency*. I must resist.
 I will do the CSS for the page tomorrow, and then the template should be ready for public consumption! Wonder if there's a way to make your product a `.zip` file on Gumroad.
 - [x] #task publish first day as a micro-post on 404 🔼 ➕ 2026-11-18 ⏳ 2026-11-18 ✅ 2026-11-18
-- [ ] #task make a blog post on starting this for 404 (don't overthink, just post it) 🔼 ➕ 2026-11-18 ⏳ 2026-11-21
+- [ ] #task make a blog post on starting this for 404 (don't overthink, just post it) 🔼 ➕ 2026-11-18 ⏳ 2026-12-02
 
 **_Link to work:_** N/A (nothing posted yet)
 ## Day 0 (template)

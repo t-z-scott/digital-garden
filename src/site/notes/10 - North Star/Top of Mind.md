@@ -1,12 +1,8 @@
 ---
-{"dg-publish":true,"permalink":"/10-north-star/top-of-mind/","noteIcon":"","created":"2026-10-15T23:32:16.058-07:00","updated":"2026-11-16T21:12:06.376-08:00","ctime":"2026-10-15T23:32:16.058-07:00","mtime":"2026-11-16T21:12:06.376-08:00","dg-note-properties":{"growth":"evergreen"}}
+{"dg-publish":true,"permalink":"/10-north-star/top-of-mind/","tags":["area/north-star","keyword/top-of-mind"],"noteIcon":"","created":"2026-10-15T23:32:16.058-07:00","updated":"2026-11-29T18:46:26.770-08:00","ctime":"2026-10-15T23:32:16.058-07:00","mtime":"2026-11-29T18:46:26.770-08:00","dg-note-properties":{"created":"2026-10-15","type":["original"],"tags":["area/north-star","keyword/top-of-mind"],"up":["[[50 - Outputs/Taylor Scott's Digital Garden]]"],"growth":"evergreen"}}
 ---
 
-Date created: [[20 - Logs/25 - Days/2026-10-15\|2026-10-15]] 
-Type: #type/original 
-Area: #area/north-star 
-Keyword: #keyword/top-of-mind 
-Last updated: [[20 - Logs/25 - Days/2026-11-16\|2026-11-16]] 
+> *Last updated: [[20 - Logs/25 - Days/2026-11-16\|2026-11-16]]* 
 
 ---
 

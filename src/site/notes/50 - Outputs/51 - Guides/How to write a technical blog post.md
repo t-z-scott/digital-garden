@@ -1,17 +1,12 @@
 ---
-{"dg-publish":true,"permalink":"/50-outputs/51-guides/how-to-write-a-technical-blog-post/","noteIcon":"","created":"2026-11-01T00:57:50.354-07:00","updated":"2026-11-14T16:50:40.458-08:00","ctime":"2026-11-01T00:57:50.354-07:00","mtime":"2026-11-14T16:50:40.458-08:00","dg-note-properties":{"growth":"budding"}}
+{"dg-publish":true,"permalink":"/50-outputs/51-guides/how-to-write-a-technical-blog-post/","tags":["area/personal-development","keyword/writing","keyword/technology"],"noteIcon":"","created":"2026-11-01T00:57:50.354-07:00","updated":"2026-11-29T21:26:38.374-08:00","ctime":"2026-11-01T00:57:50.354-07:00","mtime":"2026-11-29T21:26:38.374-08:00","dg-note-properties":{"created":"2026-11-01","type":["reference"],"tags":["area/personal-development","keyword/writing","keyword/technology"],"up":["[[40 - Projects/43 - Efforts/404onthefloor.com]]"],"growth":"budding"}}
 ---
 
-Date created: [[20 - Logs/25 - Days/2026-11-01\|2026-11-01]] 
-Type: #type/reference #type/list 
-Area: #area/personal-development 
-Keywords: #keyword/writing #keyword/technology 
-Source: [Black Girl Bytes](https://blackgirlbytes.dev/the-ultimate-guide-to-writing-technical-blog-posts) (Rizel Scarlett)
-Last updated: 
-
----
-
+> *source: [Black Girl Bytes](https://blackgirlbytes.dev/the-ultimate-guide-to-writing-technical-blog-posts)* (Rizel Scarlett)
+> 
 > *context: This is a reminder to myself.* 
+
+---
 
 >[!quote]
 > "The trick to writing is to stop not writing."

@@ -1,13 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/30-ideaverse/writing-as-thinking/","noteIcon":"","created":"2026-10-31T07:54:01.545-07:00","updated":"2026-10-31T08:11:18.537-07:00","ctime":"2026-10-31T07:54:01.545-07:00","mtime":"2026-10-31T08:11:18.537-07:00","dg-note-properties":{"aliases":["writing as thinking","Writing is thinking","writing makes your thoughts visible"],"growth":"evergreen"}}
----
-
-Date created: [[20 - Logs/25 - Days/2026-10-31\|2026-10-31]] 
-Type: #type/opinion 
-Area: #area/personal-development 
-Keywords: #keyword/writing #keyword/thinking 
-Last updated: 
-
+{"dg-publish":true,"permalink":"/30-ideaverse/writing-as-thinking/","tags":["area/personal-development","keyword/writing","keyword/thinking"],"noteIcon":"","created":"2026-10-31T07:54:01.545-07:00","updated":"2026-11-29T21:20:44.374-08:00","ctime":"2026-10-31T07:54:01.545-07:00","mtime":"2026-11-29T21:20:44.374-08:00","dg-note-properties":{"aliases":["writing as thinking","Writing is thinking","writing makes your thoughts visible"],"created":"2026-10-31","type":["opinion"],"tags":["area/personal-development","keyword/writing","keyword/thinking"],"up":["[[60 - Utilities/65 - Maps/Concepts Map]]"],"growth":"evergreen"}}
 ---
 
 >[!quote] 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/50-outputs/taylor-scott-s-digital-garden/","tags":["type/original","gardenEntry"],"noteIcon":"","created":"2026-10-27T06:58:37.812-07:00","updated":"2026-11-01T18:35:18.598-08:00","ctime":"2026-10-27T06:58:37.812-07:00","mtime":"2026-11-01T18:35:18.598-08:00","dg-note-properties":{"tags":["type/original","gardenEntry"],"growth":"evergreen"}}
+{"dg-publish":true,"permalink":"/50-outputs/taylor-scott-s-digital-garden/","tags":["type/original","gardenEntry"],"noteIcon":"","created":"2026-10-27T06:58:37.812-07:00","updated":"2026-11-29T21:23:37.893-08:00","ctime":"2026-10-27T06:58:37.812-07:00","mtime":"2026-11-29T21:23:37.893-08:00","dg-note-properties":{"created":"2026-10-27","type":["original"],"tags":["type/original","gardenEntry"],"up":["[[40 - Projects/43 - Efforts/404onthefloor.com]]"],"growth":"evergreen"}}
 ---
 
 Welcome to my [[30 - Ideaverse/digital garden\|digital garden]]! I'm [[50 - Outputs/Intro to Taylor 101\|Taylor]].
