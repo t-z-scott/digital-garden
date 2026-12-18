@@ -13,4 +13,4 @@
 - [[60 - Utilities/69 - Meta/My PKM Workflows - Global Guidelines\|My PKM Workflows - Global Guidelines]] 
 - [[60 - Utilities/65 - Maps/My System\|My System]] (effort)
 - [[60 - Utilities/69 - Meta/My PKM System - Inputs + Outputs\|My PKM System - Inputs + Outputs]] (overview)
-- [[My PKM Guiding Principles\|My PKM Guiding Principles]] 
+- [[60 - Utilities/69 - Meta/My PKM Guiding Principles\|My PKM Guiding Principles]] 
