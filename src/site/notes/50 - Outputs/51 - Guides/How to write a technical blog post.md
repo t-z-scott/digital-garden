@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/50-outputs/51-guides/how-to-write-a-technical-blog-post/","tags":["area/personal-development","keyword/writing","keyword/technology"],"noteIcon":"","created":"2026-11-01T00:57:50.354-07:00","updated":"2026-12-02T21:12:31.335-08:00","ctime":"2026-11-01T00:57:50.354-07:00","mtime":"2026-12-02T21:12:31.335-08:00","dg-note-properties":{"created":"2026-11-01","type":["reference"],"tags":["area/personal-development","keyword/writing","keyword/technology"],"up":["[[40 - Projects/43 - Efforts/404onthefloor.com]]"],"growth":"budding"}}
+{"dg-publish":true,"permalink":"/50-outputs/51-guides/how-to-write-a-technical-blog-post/","tags":["area/personal-development","keyword/writing","keyword/technology"],"noteIcon":"","created":"2026-11-01T00:57:50.354-07:00","updated":"2026-12-02T21:12:31.335-08:00","ctime":"2026-11-01T00:57:50.354-07:00","mtime":"2026-12-02T21:12:31.335-08:00","dg-note-properties":{"created":"2026-11-01","type":["reference"],"tags":["area/personal-development","keyword/writing","keyword/technology"],"up":["[[60 - Utilities/65 - Maps/404onthefloor.com]]"],"growth":"budding"}}
 ---
 
 > *source: [Black Girl Bytes](https://blackgirlbytes.dev/the-ultimate-guide-to-writing-technical-blog-posts)* (Rizel Scarlett)

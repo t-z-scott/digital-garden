@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/40-projects/100-days-of-code/","tags":["area/career","area/personal-development","keyword/programming","keyword/development"],"noteIcon":"","created":"2026-11-17T23:51:34.491-08:00","updated":"2026-12-03T00:07:12.350-08:00","ctime":"2026-11-17T23:51:34.491-08:00","mtime":"2026-12-03T00:07:12.350-08:00","dg-note-properties":{"created":"2026-11-17","type":["project"],"project status":"on","tags":["area/career","area/personal-development","keyword/programming","keyword/development"],"up":["[[40 - Projects/43 - Efforts/My Job Search]]"]}}
+{"dg-publish":true,"permalink":"/40-projects/100-days-of-code/","tags":["area/career","area/personal-development","keyword/programming","keyword/development"],"noteIcon":"","created":"2026-11-17T23:51:34.491-08:00","updated":"2026-12-16T08:52:33.616-08:00","ctime":"2026-11-17T23:51:34.491-08:00","mtime":"2026-12-16T08:52:33.616-08:00","dg-note-properties":{"created":"2026-11-17","type":["project"],"project status":"sleeping","tags":["area/career","area/personal-development","keyword/programming","keyword/development"],"up":["[[40 - Projects/43 - Efforts/My Job Search]]"]}}
 ---
 
 # log 🪵
@@ -10,9 +10,9 @@
 { .block-language-dataview}
 
 # ideas 💡
-- [x] HTML/CSS link-in-bio
-- [ ] one automation script
-- [ ] mi portfolio
+- [x] HTML/CSS link-in-bio ✅ 2026-12-04 
+- [ ] one automation script 
+- [ ] mi portfolio 
 - [ ] iA writer theme for Obsidian
 - markdown notes over files
 
@@ -48,8 +48,8 @@ views:
 **_Thoughts:_** HTML is slowly becoming less of a mystery to me. I really missed this feeling of tangibly piecing together a concept. I should code more often 😅 which is why I'm doing this, so...
 I find myself really wanting to pick back up where I left off! But it's not about going on a coding binge, it's about *consistency*. I must resist.
 I will do the CSS for the page tomorrow, and then the template should be ready for public consumption! Wonder if there's a way to make your product a `.zip` file on Gumroad.
-- [x] #task publish first day as a micro-post on 404 🔼 ➕ 2026-11-18 ⏳ 2026-11-18 ✅ 2026-11-18
-- [ ] #task make a blog post on starting this for 404 (don't overthink, just post it) 🔼 ➕ 2026-11-18 ⏳ 2026-12-04
+- [x] #task publish first day as a micro-post on 404 🔼 ➕ 2026-11-18 ⏳ 2026-11-18 ✅ 2026-11-18 🆔 mx98w1ly
+- [ ] #task make a blog post on starting this for 404 (don't overthink, just post it) 🆔 mx98wbfg 🔼 ➕ 2026-11-18
 
 **_Link to work:_** N/A (nothing posted yet)
 ## Day 0 (template)
