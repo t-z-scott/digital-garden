@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/30-ideaverse/try-hack-me-advent-of-cyber-2026/","tags":["area/personal-development","area/career","keyword/cybersecurity"],"noteIcon":"","created":"2026-12-02T21:14:46.287-08:00","updated":"2026-12-17T15:34:31.025-08:00","ctime":"2026-12-02T21:14:46.287-08:00","mtime":"2026-12-17T15:34:31.025-08:00","dg-note-properties":{"created":"2026-12-02","type":["reference","project"],"tags":["area/personal-development","area/career","keyword/cybersecurity"],"up":["[[60 - Utilities/65 - Maps/Cybersecurity Map]]"],"growth":"seedling"}}
+{"dg-publish":true,"permalink":"/30-ideaverse/try-hack-me-advent-of-cyber-2026/","tags":["area/personal-development","area/career","keyword/cybersecurity"],"noteIcon":"","created":"2026-12-02T21:14:46.287-08:00","updated":"2026-12-18T00:00:22.799-08:00","ctime":"2026-12-02T21:14:46.287-08:00","mtime":"2026-12-18T00:00:22.799-08:00","dg-note-properties":{"created":"2026-12-02","type":["reference","project"],"tags":["area/personal-development","area/career","keyword/cybersecurity"],"up":["[[60 - Utilities/65 - Maps/Cybersecurity Map]]"],"growth":"seedling"}}
 ---
 
 i did AoC 2022 & 2023 (& 17% of 2024)
@@ -60,8 +60,9 @@ i did AoC 2022 & 2023 (& 17% of 2024)
 - `pwd`, `ls`, `whoami`, `hostname` 
 	- `ls -la` for hidden files
 
->[!info]- `uptime` tells you how long the system has been running since it last booted, plus how many users are logged in and how busy it is.
-> Add `-p` ("pretty") for a plain-English version.
+>[!info]- `uptime` tells you how long the system has been running since it last booted
+> plus how many users are logged in and how busy it is.
+>- add `-p` ("pretty") for a plain-English version.
 
 # Day 10 - SQL injection
 tk
